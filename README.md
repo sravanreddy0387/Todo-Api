@@ -15,7 +15,7 @@ download the .NET 8 SDK directly from the official Microsoft website: [https://d
 
 1. Navigate to the project directory:
    ```
-   cd /Users/sravani/Desktop/TODOListNew/Todo-Api
+   cd **Your Folder Location**/Todo-Api
    ```
 
 2. Restore the dependencies:
